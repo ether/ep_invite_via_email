@@ -13,7 +13,7 @@
   },
   "contributors": [],
   "dependencies": {
-    "emailjs": "6.0.1"
+    "emailjs": "6.1.0"
   },
   "engines": {
     "node": ">=22.0.0"
